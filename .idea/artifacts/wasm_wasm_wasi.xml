@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="wasm-wasm-wasi">
+    <output-path>$PROJECT_DIR$/wasm/build/libs</output-path>
+    <root id="archive" name="wasm-wasm-wasi.jar">
+      <element id="module-output" name="embedding.wasm.wasmWasiMain" />
+    </root>
+  </artifact>
+</component>

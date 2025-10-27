@@ -1,0 +1,16 @@
+plugins {
+    id("buildsrc.convention.kotlin-jvm")
+    alias(libs.plugins.kotlinPluginSerialization)
+    application
+}
+
+dependencies {
+    implementation(project(":utils"))
+    implementation(libs.bundles.kotlinxEcosystem)
+    implementation(libs.bundles.logging)
+    implementation(libs.bundles.graalwasm)
+}
+
+application {
+    mainClass = "com.github.frederikpietzko.app.AppKt"
+}
